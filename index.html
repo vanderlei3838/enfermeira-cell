@@ -8,7 +8,7 @@ h1{margin:6px 0 4px;font-size:34px}header p{margin:0;opacity:.95}
 main{max-width:560px;margin:auto;padding:18px}
 .card{background:#fff;border:2px solid #ffd7dc;border-radius:22px;padding:18px;margin:14px 0;box-shadow:0 8px 24px rgba(160,20,40,.08)}
 h2{color:#a30f27;margin:0 0 10px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.svc{background:#fff0f2;border:1px solid #ffc9d1;border-radius:18px;padding:16px;text-align:center;font-weight:700}
+.svc{background:#fff0f2;border:1px solid #ffc9d1;border-radius:18px;padding:16px;text-align:center;font-weight:700;cursor:pointer;font:inherit;color:inherit;width:100%}.svc:active{transform:scale(.97);background:#ffe3e8}.svc small{display:block;margin-top:8px;color:#c8102e;font-size:12px;font-weight:800}
 .svc span{display:block;font-size:34px;margin-bottom:6px}
 .btn{display:block;width:100%;border:0;background:#c8102e;color:#fff;padding:16px;border-radius:16px;font-size:17px;font-weight:800;cursor:pointer;margin-top:12px}
 .btn2{background:#fff;color:#c8102e;border:2px solid #c8102e}
@@ -21,18 +21,23 @@ nav button b{display:block;font-size:22px}nav button.on{color:#c8102e}
 pre{white-space:pre-wrap;background:#fff0f2;padding:14px;border-radius:14px}
 table{width:100%;border-collapse:collapse}td,th{padding:9px;border-bottom:1px solid #ffe0e4;text-align:left;font-size:14px}
 .row{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:9px 0;border-bottom:1px solid #ffe0e4;font-size:14px}.del{background:#ffe3e8;color:#a30f27;border:0;border-radius:10px;padding:7px 10px;font-weight:800;cursor:pointer}.empty{color:#8a5a63}.tag{display:inline-block;background:#ffe3e8;color:#a30f27;border-radius:99px;padding:4px 10px;font-weight:700;font-size:12px}
+.modal{display:none;position:fixed;inset:0;background:rgba(58,13,20,.55);z-index:50;padding:18px;align-items:center;justify-content:center}.modal.on{display:flex}.modal-box{background:#fff;border:3px solid #ffd7dc;border-radius:26px;max-width:480px;width:100%;max-height:88vh;overflow:auto;padding:24px;text-align:center;box-shadow:0 20px 50px rgba(0,0,0,.3)}.modal-box .big{font-size:58px}.modal-box .deco2{font-size:22px;letter-spacing:6px}.modal-box p{line-height:1.55;text-align:left}
 </style></head><body>
 <header><div class="deco">🧸 🌼 🧸 🌸 🧸</div><img src="assets/caricatura.jpg" alt="Enfermeira Cell" style="width:min(78vw,340px);border-radius:28px;border:5px solid #fff;box-shadow:0 14px 36px rgba(0,0,0,.3);margin-top:12px"><div><img src="assets/foto.jpg" alt="Foto da Cell" style="width:84px;height:84px;object-fit:cover;border-radius:50%;border:4px solid #fff;margin-top:-42px;position:relative"></div><h1>Enfermeira Cell</h1><p>Enfermeira da Santa Casa de Avaré 🌷</p></header>
 <main>
 <section class="sec on" id="inicio"><div class="card"><h2>🧸 Bem-vindo(a)!</h2><p>Enfermeira da Santa Casa de Avaré, com carinho, respeito e profissionalismo no cuidado com cada paciente. Fale direto com ela no WhatsApp. 🌸</p><a class="btn" style="display:block;text-align:center;text-decoration:none" href="https://wa.me/5514997420543?text=Ol%C3%A1%2C%20Enfermeira%20Cell!%20%F0%9F%A7%B8" target="_blank">💬 Falar no WhatsApp</a><button class="btn btn2" id="install">Instalar aplicativo</button></div>
-<div class="card"><h2>🌷 Serviços em destaque</h2><div class="grid"><div class="svc"><span>🩹</span>Curativos</div><div class="svc"><span>💊</span>Medicação</div><div class="svc"><span>🧸</span>Acompanhamento</div><div class="svc"><span>🌙</span>Plantão na Santa Casa</div></div></div></section>
+<div class="card"><h2>🌷 Serviços em destaque</h2><div class="grid"><button class="svc" onclick="openService(0)"><span>🩹</span>Curativos<small>Toque para ver 🌸</small></button><button class="svc" onclick="openService(1)"><span>💊</span>Medicação<small>Toque para ver 🌸</small></button><button class="svc" onclick="openService(3)"><span>🧸</span>Acompanhamento<small>Toque para ver 🌸</small></button><button class="svc" onclick="openService(4)"><span>🌙</span>Plantão na Santa Casa<small>Toque para ver 🌸</small></button></div></div></section>
 
 <section class="sec" id="servicos"><div class="card"><h2>🌸 Serviços</h2><div class="grid">
-<div class="svc"><span>🩹</span>Curativos</div><div class="svc"><span>💊</span>Administração de medicação</div>
-<div class="svc"><span>🩺</span>Aferição de pressão e glicemia</div><div class="svc"><span>🧸</span>Acompanhamento de paciente</div>
-<div class="svc"><span>🌙</span>Plantão na Santa Casa</div><div class="svc"><span>👵</span>Cuidado com idosos</div>
-<div class="svc"><span>🛏️</span>Pós-operatório</div><div class="svc"><span>🌼</span>Banho e higiene assistida</div></div>
-<p>Cuidado de enfermagem na Santa Casa de Avaré, com carinho e profissionalismo. 🌷</p><a class="btn" style="display:block;text-align:center;text-decoration:none" href="https://wa.me/5514997420543?text=Ol%C3%A1%2C%20Enfermeira%20Cell!%20%F0%9F%A7%B8" target="_blank">💬 Falar no WhatsApp</a></div></section>
+<button class="svc" onclick="openService(0)"><span>🩹</span>Curativos<small>Toque para ver 🌸</small></button>
+<button class="svc" onclick="openService(1)"><span>💊</span>Administração de medicação<small>Toque para ver 🌸</small></button>
+<button class="svc" onclick="openService(2)"><span>🩺</span>Aferição de pressão e glicemia<small>Toque para ver 🌸</small></button>
+<button class="svc" onclick="openService(3)"><span>🧸</span>Acompanhamento de paciente<small>Toque para ver 🌸</small></button>
+<button class="svc" onclick="openService(4)"><span>🌙</span>Plantão na Santa Casa<small>Toque para ver 🌸</small></button>
+<button class="svc" onclick="openService(5)"><span>👵</span>Cuidado com idosos<small>Toque para ver 🌸</small></button>
+<button class="svc" onclick="openService(6)"><span>🛏️</span>Pós-operatório<small>Toque para ver 🌸</small></button>
+<button class="svc" onclick="openService(7)"><span>🌼</span>Banho e higiene assistida<small>Toque para ver 🌸</small></button></div>
+<p>Cuidado de enfermagem na Santa Casa de Avaré, com carinho e profissionalismo. Toque em um serviço para ver os detalhes. 🌷</p><a class="btn" style="display:block;text-align:center;text-decoration:none" href="https://wa.me/5514997420543?text=Ol%C3%A1%2C%20Enfermeira%20Cell!%20%F0%9F%A7%B8" target="_blank">💬 Falar no WhatsApp</a></div></section>
 
 
 <section class="sec" id="como"><div class="card"><h2>🌷 Como Funciona</h2><p>1️⃣ A Enfermeira Cell trabalha na Santa Casa de Avaré 🏥<br><br>2️⃣ Cuida dos pacientes com carinho, respeito e profissionalismo 🧸<br><br>3️⃣ Para falar com ela, chama direto no WhatsApp 🌸<br><br>4️⃣ Toque no botão verde e mande sua mensagem ❤️</p></div></section>
@@ -65,6 +70,7 @@ table{width:100%;border-collapse:collapse}td,th{padding:9px;border-bottom:1px so
 </div>
 </section>
 </main>
+<div class="modal" id="serviceModal" onclick="if(event.target===this)closeService()"><div class="modal-box" role="dialog" aria-modal="true"><div class="deco2">🧸 🌸 🌼 🌷 🧸</div><div class="big" id="svcIcon"></div><h2 id="svcTitle"></h2><p id="svcDesc"></p><a class="btn" id="svcWhats" style="display:block;text-align:center;text-decoration:none" href="#" target="_blank">💬 Falar no WhatsApp</a><button class="btn btn2" onclick="closeService()">← Voltar</button></div></div>
 <nav>
 <button class="on" data-s="inicio" onclick="go('inicio')"><b>🏠</b>Início</button>
 <button data-s="servicos" onclick="go('servicos')"><b>🌸</b>Serviços</button>
@@ -93,6 +99,19 @@ renderList('estoque',it=>'<b>'+esc(it[0])+'</b>'+(it[1]?' • Qtd: '+esc(it[1]):
 let ent=0,sai=0;d.financeiro.forEach(it=>{const val=parseFloat(String(it[1]).replace(',','.'))||0;if(it[2]==='Saída')sai+=val;else ent+=val});
 document.getElementById('resumo').innerHTML='<p>🧸 Pacientes cadastrados: <b>'+d.pacientes.length+'</b><br>🌼 Compromissos na agenda: <b>'+d.agenda.length+'</b><br>💰 Entradas: <b>'+money(ent)+'</b><br>💸 Saídas: <b>'+money(sai)+'</b><br>❤️ Saldo: <b>'+money(ent-sai)+'</b></p>';
 document.getElementById('relatorio').innerHTML='<p>Pacientes: <b>'+d.pacientes.length+'</b> • Compromissos na agenda: <b>'+d.agenda.length+'</b><br>Lançamentos: <b>'+d.financeiro.length+'</b> • Itens em estoque: <b>'+d.estoque.length+'</b><br>Saldo financeiro: <b>'+money(ent-sai)+'</b></p>'}
+
+const SERVICES=[
+{icon:'🩹',name:'Curativos',desc:'Troca e cuidado de curativos com atenção, higiene e carinho na Santa Casa de Avaré, acompanhando a evolução da ferida e o conforto do paciente. 🧸🌸'},
+{icon:'💊',name:'Administração de medicação',desc:'Administração de medicação nos horários certos, com responsabilidade e conferência cuidadosa, conforme a prescrição médica, na Santa Casa de Avaré. 🌼'},
+{icon:'🩺',name:'Aferição de pressão e glicemia',desc:'Aferição de pressão arterial e glicemia com atenção aos sinais do paciente, registrando e comunicando qualquer alteração à equipe da Santa Casa de Avaré. 🌷'},
+{icon:'🧸',name:'Acompanhamento de paciente',desc:'Acompanhamento próximo do paciente durante a internação na Santa Casa de Avaré, com presença, carinho, observação dos sinais e apoio à família. 🧸🌸'},
+{icon:'🌙',name:'Plantão na Santa Casa',desc:'Plantão de enfermagem na Santa Casa de Avaré, cuidando dos pacientes durante todo o turno com profissionalismo, respeito e atenção. 🌙🌼'},
+{icon:'👵',name:'Cuidado com idosos',desc:'Cuidado especial com pacientes idosos na Santa Casa de Avaré: paciência, respeito, conforto, higiene e atenção redobrada em cada detalhe. 🌸'},
+{icon:'🛏️',name:'Pós-operatório',desc:'Cuidados no pós-operatório na Santa Casa de Avaré: observação, curativos, medicação nos horários certos e apoio na recuperação do paciente. 🌷🧸'},
+{icon:'🌼',name:'Banho e higiene assistida',desc:'Banho e higiene assistida com respeito, privacidade e carinho para o paciente internado na Santa Casa de Avaré, mantendo conforto e bem-estar. 🌼🌸'}];
+function openService(i){const sv=SERVICES[i];document.getElementById('svcIcon').textContent=sv.icon;document.getElementById('svcTitle').textContent=sv.name;document.getElementById('svcDesc').textContent=sv.desc;document.getElementById('svcWhats').href='https://wa.me/5514997420543?text='+encodeURIComponent('Olá, Enfermeira Cell! 🧸 Quero saber sobre: '+sv.name);document.getElementById('serviceModal').classList.add('on')}
+function closeService(){document.getElementById('serviceModal').classList.remove('on')}
+addEventListener('keydown',e=>{if(e.key==='Escape')closeService()});
 let deferred;addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e});
 document.getElementById('install').onclick=async()=>{if(deferred){deferred.prompt()}else{alert('Para instalar o aplicativo: toque nos três pontinhos do navegador e em "Instalar aplicativo" / "Adicionar à tela inicial". 🧸')}};
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
