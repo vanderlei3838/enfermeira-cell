@@ -46,7 +46,7 @@ table{width:100%;border-collapse:collapse}td,th{padding:9px;border-bottom:1px so
 
 <section class="sec" id="como"><div class="card"><h2>🌷 Como Funciona</h2><p>1️⃣ Você agenda pelo aplicativo 🌸<br><br>2️⃣ O pedido chega organizado no WhatsApp da Enfermeira Cell 🧸<br><br>3️⃣ Ela confirma horário e valor com você 🌼<br><br>4️⃣ Atendimento em casa, com carinho e profissionalismo ❤️</p></div></section>
 
-<section class="sec" id="contato"><div class="card"><h2>🧸 Contato</h2><p>Enfermeira Cell — cuidado domiciliar em Avaré 🌸</p><p>Toque em Agendar Visita, preencha e envie pelo WhatsApp. 🌼</p><button class="btn" onclick="go('agendar')">Agendar Visita</button></div></section>
+<section class="sec" id="contato"><div class="card"><h2>🧸 Contato</h2><p>Enfermeira Cell — cuidado domiciliar em Avaré 🌸</p><p>WhatsApp oficial: <b>(14) 99742-0543</b> 🌼</p><a class="btn" style="display:block;text-align:center;text-decoration:none" href="https://wa.me/5514997420543?text=Ol%C3%A1%2C%20Enfermeira%20Cell!%20Quero%20agendar%20uma%20visita.%20%F0%9F%A7%B8" target="_blank">Chamar no WhatsApp 🧸</a><button class="btn" onclick="go('agendar')">Agendar Visita</button></div></section>
 
 <section class="sec" id="admin"><div class="card" id="pinbox"><h2>🔐 Administração</h2><p>Área da Enfermeira Cell 🌸</p><label>PIN</label><input id="pin" type="password" inputmode="numeric" placeholder="Digite o PIN"><button class="btn" onclick="unlock()">Entrar</button><p id="pinerr"></p></div>
 <div id="panel" style="display:none">
@@ -94,8 +94,8 @@ Serviço: ${v('servico')}
 Endereço: ${v('endereco')}
 Quando: ${v('quando')}
 Observação: ${v('obs')}`;
-document.getElementById('out').innerHTML='<p><b>🧸 Pronto!</b> Abrindo o WhatsApp — escolha a Enfermeira Cell e toque em enviar.</p>';
-window.open('https://wa.me/?text='+encodeURIComponent(msg),'_blank')}
+document.getElementById('out').innerHTML='<p><b>🧸 Pronto!</b> Abrindo o WhatsApp da Enfermeira Cell (14) 99742-0543 — toque em enviar.</p>';
+window.open('https://wa.me/5514997420543?text='+encodeURIComponent(msg),'_blank')}
 function unlock(){if(document.getElementById('pin').value==='1234'){document.getElementById('pinbox').style.display='none';document.getElementById('panel').style.display='block';renderAdmin()}else{document.getElementById('pinerr').textContent='PIN incorreto.'}}
 
 const KEY='enfermeiraCellAdminV1';
