@@ -1,4 +1,4 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Enfermeira Cell — Amostra</title><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#b91226"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png"><style>
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Enfermeira Cell</title><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#b91226"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png"><style>
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#fff5f5;color:#3a0d14;padding-bottom:92px}
 .banner{background:#7f0d1d;color:#fff;text-align:center;padding:10px;font-weight:700;font-size:14px}
 header{background:linear-gradient(160deg,#c8102e,#8f0f22);color:#fff;padding:28px 20px 34px;border-radius:0 0 34px 34px;text-align:center;position:relative;overflow:hidden}
@@ -20,12 +20,11 @@ nav button b{display:block;font-size:22px}nav button.on{color:#c8102e}
 .sec{display:none}.sec.on{display:block}
 pre{white-space:pre-wrap;background:#fff0f2;padding:14px;border-radius:14px}
 table{width:100%;border-collapse:collapse}td,th{padding:9px;border-bottom:1px solid #ffe0e4;text-align:left;font-size:14px}
-.tag{display:inline-block;background:#ffe3e8;color:#a30f27;border-radius:99px;padding:4px 10px;font-weight:700;font-size:12px}
+.row{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:9px 0;border-bottom:1px solid #ffe0e4;font-size:14px}.del{background:#ffe3e8;color:#a30f27;border:0;border-radius:10px;padding:7px 10px;font-weight:800;cursor:pointer}.empty{color:#8a5a63}.tag{display:inline-block;background:#ffe3e8;color:#a30f27;border-radius:99px;padding:4px 10px;font-weight:700;font-size:12px}
 </style></head><body>
-<div class="banner">🌸 Amostra para aprovação 🧸</div>
 <header><div class="deco">🧸 🌼 🧸 🌸 🧸</div><img src="assets/caricatura.jpg" alt="Enfermeira Cell" style="width:min(78vw,340px);border-radius:28px;border:5px solid #fff;box-shadow:0 14px 36px rgba(0,0,0,.3);margin-top:12px"><div><img src="assets/foto.jpg" alt="Foto da Cell" style="width:84px;height:84px;object-fit:cover;border-radius:50%;border:4px solid #fff;margin-top:-42px;position:relative"></div><h1>Enfermeira Cell</h1><p>Cuidado domiciliar com carinho em Avaré 🌷</p></header>
 <main>
-<section class="sec on" id="inicio"><div class="card"><h2>🧸 Bem-vindo(a)!</h2><p>Atendimento de enfermagem em casa, com carinho, respeito e profissionalismo. Agende uma visita pelo aplicativo e receba tudo organizado. 🌸</p><button class="btn" onclick="go('agendar')">🌼 Agendar Visita</button><button class="btn btn2" id="install">Instalar amostra</button></div>
+<section class="sec on" id="inicio"><div class="card"><h2>🧸 Bem-vindo(a)!</h2><p>Atendimento de enfermagem em casa, com carinho, respeito e profissionalismo. Agende uma visita pelo aplicativo e receba tudo organizado. 🌸</p><button class="btn" onclick="go('agendar')">🌼 Agendar Visita</button><button class="btn btn2" id="install">Instalar aplicativo</button></div>
 <div class="card"><h2>🌷 Serviços em destaque</h2><div class="grid"><div class="svc"><span>🩹</span>Curativos</div><div class="svc"><span>💊</span>Medicação</div><div class="svc"><span>🧸</span>Acompanhamento</div><div class="svc"><span>🌙</span>Plantão domiciliar</div></div></div></section>
 
 <section class="sec" id="servicos"><div class="card"><h2>🌸 Serviços</h2><div class="grid">
@@ -43,21 +42,37 @@ table{width:100%;border-collapse:collapse}td,th{padding:9px;border-bottom:1px so
 <label>Endereço</label><input id="endereco" placeholder="Rua, número, bairro — Avaré">
 <label>Data e horário desejados</label><input id="quando" placeholder="Ex.: amanhã às 9h">
 <label>Observação</label><textarea id="obs" rows="3" placeholder="Conte um pouco da necessidade"></textarea>
-<button class="btn" onclick="preview()">Enviar pedido 🧸</button><div id="out"></div></div></section>
+<button class="btn" onclick="sendWhats()">Enviar pelo WhatsApp 🧸</button><div id="out"></div></div></section>
 
 <section class="sec" id="como"><div class="card"><h2>🌷 Como Funciona</h2><p>1️⃣ Você agenda pelo aplicativo 🌸<br><br>2️⃣ O pedido chega organizado no WhatsApp da Enfermeira Cell 🧸<br><br>3️⃣ Ela confirma horário e valor com você 🌼<br><br>4️⃣ Atendimento em casa, com carinho e profissionalismo ❤️</p></div></section>
 
-<section class="sec" id="contato"><div class="card"><h2>🧸 Contato</h2><p>Enfermeira Cell — cuidado domiciliar em Avaré 🌸</p><p>O WhatsApp oficial entra na versão completa do aplicativo. Nesta amostra, use a aba Agendar Visita para testar como o pedido chega.</p><button class="btn" onclick="go('agendar')">Agendar Visita</button></div></section>
+<section class="sec" id="contato"><div class="card"><h2>🧸 Contato</h2><p>Enfermeira Cell — cuidado domiciliar em Avaré 🌸</p><p>Toque em Agendar Visita, preencha e envie pelo WhatsApp. 🌼</p><button class="btn" onclick="go('agendar')">Agendar Visita</button></div></section>
 
-<section class="sec" id="admin"><div class="card" id="pinbox"><h2>🔐 Administração</h2><p>Área da Enfermeira Cell 🌸</p><label>PIN</label><input id="pin" type="password" inputmode="numeric" placeholder="PIN de demonstração"><button class="btn" onclick="unlock()">Entrar</button><p id="pinerr"></p></div>
+<section class="sec" id="admin"><div class="card" id="pinbox"><h2>🔐 Administração</h2><p>Área da Enfermeira Cell 🌸</p><label>PIN</label><input id="pin" type="password" inputmode="numeric" placeholder="Digite o PIN"><button class="btn" onclick="unlock()">Entrar</button><p id="pinerr"></p></div>
 <div id="panel" style="display:none">
-<div class="card"><h2>📊 Resumo <span class="tag">amostra</span></h2><p>🧸 Pacientes ativos: —<br>🌼 Visitas da semana: —<br>💰 A receber: —</p></div>
-<div class="card"><h2>🧸 Pacientes / Clientes <span class="tag">amostra</span></h2><table><tr><th>Paciente</th><th>Bairro</th><th>Serviço</th></tr><tr><td>Exemplo 🌸</td><td>—</td><td>Curativo</td></tr></table></div>
-<div class="card"><h2>🗓️ Agenda <span class="tag">amostra</span></h2><p>Nenhuma visita de demonstração agendada. 🌼</p></div>
-<div class="card"><h2>💰 Financeiro <span class="tag">amostra</span></h2><p>Entradas, saídas e a receber aparecem aqui na versão completa.</p></div>
-<div class="card"><h2>🧴 Estoque <span class="tag">amostra</span></h2><p>Curativos, luvas, gazes e materiais controlados aqui. 🌷</p></div>
-<div class="card"><h2>📈 Relatórios <span class="tag">amostra</span></h2><p>Visitas por mês, serviços mais pedidos e faturamento.</p></div>
-</div></section>
+<div class="card"><h2>📊 Resumo</h2><div id="resumo"></div></div>
+<div class="card"><h2>🧸 Pacientes / Clientes</h2><div id="list-pacientes"></div>
+<label>Nome do paciente</label><input id="p-nome" placeholder="Nome">
+<label>Bairro</label><input id="p-bairro" placeholder="Bairro">
+<label>Serviço</label><input id="p-servico" placeholder="Ex.: Curativo">
+<button class="btn" onclick="addItem('pacientes',['p-nome','p-bairro','p-servico'])">Adicionar paciente 🌸</button></div>
+<div class="card"><h2>🗓️ Agenda</h2><div id="list-agenda"></div>
+<label>Paciente</label><input id="a-paciente" placeholder="Nome do paciente">
+<label>Data e horário</label><input id="a-quando" placeholder="Ex.: 23/12 às 9h">
+<label>Serviço</label><input id="a-servico" placeholder="Ex.: Plantão">
+<button class="btn" onclick="addItem('agenda',['a-paciente','a-quando','a-servico'])">Adicionar visita 🌼</button></div>
+<div class="card"><h2>💰 Financeiro</h2><div id="list-financeiro"></div>
+<label>Descrição</label><input id="f-desc" placeholder="Ex.: Visita Dona Maria">
+<label>Valor (R$)</label><input id="f-valor" inputmode="decimal" placeholder="Ex.: 150">
+<label>Tipo</label><select id="f-tipo"><option>Entrada</option><option>Saída</option></select>
+<button class="btn" onclick="addItem('financeiro',['f-desc','f-valor','f-tipo'])">Adicionar lançamento</button></div>
+<div class="card"><h2>🧴 Estoque</h2><div id="list-estoque"></div>
+<label>Material</label><input id="e-item" placeholder="Ex.: Luvas">
+<label>Quantidade</label><input id="e-qtd" inputmode="numeric" placeholder="Ex.: 20">
+<button class="btn" onclick="addItem('estoque',['e-item','e-qtd'])">Adicionar material 🌷</button></div>
+<div class="card"><h2>📈 Relatórios</h2><div id="relatorio"></div><p>Os dados ficam salvos neste aparelho. 🧸</p></div>
+</div>
+</section>
 </main>
 <nav>
 <button class="on" data-s="inicio" onclick="go('inicio')"><b>🏠</b>Início</button>
@@ -70,10 +85,36 @@ table{width:100%;border-collapse:collapse}td,th{padding:9px;border-bottom:1px so
 <script>
 function go(id){document.querySelectorAll('.sec').forEach(s=>s.classList.toggle('on',s.id===id));document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.s===id));scrollTo(0,0)}
 function v(id){return document.getElementById(id).value.trim()||'—'}
-function preview(){const msg=`Olá, Enfermeira Cell! 🌸 Quero agendar uma visita.\n\nNome: ${v('nome')}\nWhatsApp: ${v('fone')}\nPaciente: ${v('paciente')}\nServiço: ${v('servico')}\nEndereço: ${v('endereco')}\nQuando: ${v('quando')}\nObservação: ${v('obs')}`;
-document.getElementById('out').innerHTML='<p><b>🧸 Amostra:</b> na versão completa, este pedido cai direto no WhatsApp da Enfermeira Cell. Nada foi enviado nem salvo.</p><pre></pre>';document.querySelector('#out pre').textContent=msg}
-function unlock(){if(document.getElementById('pin').value==='1234'){document.getElementById('pinbox').style.display='none';document.getElementById('panel').style.display='block'}else{document.getElementById('pinerr').textContent='PIN incorreto. Na amostra, use 1234.'}}
+function sendWhats(){const msg=`Olá, Enfermeira Cell! 🌸 Quero agendar uma visita.
+
+Nome: ${v('nome')}
+WhatsApp: ${v('fone')}
+Paciente: ${v('paciente')}
+Serviço: ${v('servico')}
+Endereço: ${v('endereco')}
+Quando: ${v('quando')}
+Observação: ${v('obs')}`;
+document.getElementById('out').innerHTML='<p><b>🧸 Pronto!</b> Abrindo o WhatsApp — escolha a Enfermeira Cell e toque em enviar.</p>';
+window.open('https://wa.me/?text='+encodeURIComponent(msg),'_blank')}
+function unlock(){if(document.getElementById('pin').value==='1234'){document.getElementById('pinbox').style.display='none';document.getElementById('panel').style.display='block';renderAdmin()}else{document.getElementById('pinerr').textContent='PIN incorreto.'}}
+
+const KEY='enfermeiraCellAdminV1';
+function loadData(){try{return JSON.parse(localStorage.getItem(KEY))||{pacientes:[],agenda:[],financeiro:[],estoque:[]}}catch(e){return{pacientes:[],agenda:[],financeiro:[],estoque:[]}}}
+function saveData(d){localStorage.setItem(KEY,JSON.stringify(d))}
+function esc(x){return String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function addItem(kind,ids){const vals=ids.map(id=>document.getElementById(id).value.trim());if(!vals[0]){alert('Preencha o primeiro campo. 🌸');return}const d=loadData();d[kind].push(vals);saveData(d);ids.forEach(id=>document.getElementById(id).value='');renderAdmin()}
+function delItem(kind,i){const d=loadData();d[kind].splice(i,1);saveData(d);renderAdmin()}
+function money(n){return n.toLocaleString('pt-BR',{style:'currency',currency:'BRL'})}
+function renderList(kind,fmt){const d=loadData();const el=document.getElementById('list-'+kind);if(!d[kind].length){el.innerHTML='<p class="empty">Nada cadastrado ainda. 🌼</p>';return}el.innerHTML=d[kind].map((it,i)=>'<div class="row"><span>'+fmt(it)+'</span><button class="del" onclick="delItem(\''+kind+'\','+i+')">Excluir</button></div>').join('')}
+function renderAdmin(){const d=loadData();
+renderList('pacientes',it=>'<b>'+esc(it[0])+'</b>'+(it[1]?' • '+esc(it[1]):'')+(it[2]?' • '+esc(it[2]):''));
+renderList('agenda',it=>'<b>'+esc(it[0])+'</b>'+(it[1]?' • '+esc(it[1]):'')+(it[2]?' • '+esc(it[2]):''));
+renderList('financeiro',it=>'<b>'+esc(it[0])+'</b> • '+esc(it[2]||'Entrada')+' • '+money(parseFloat(String(it[1]).replace(',','.'))||0));
+renderList('estoque',it=>'<b>'+esc(it[0])+'</b>'+(it[1]?' • Qtd: '+esc(it[1]):''));
+let ent=0,sai=0;d.financeiro.forEach(it=>{const val=parseFloat(String(it[1]).replace(',','.'))||0;if(it[2]==='Saída')sai+=val;else ent+=val});
+document.getElementById('resumo').innerHTML='<p>🧸 Pacientes cadastrados: <b>'+d.pacientes.length+'</b><br>🌼 Visitas na agenda: <b>'+d.agenda.length+'</b><br>💰 Entradas: <b>'+money(ent)+'</b><br>💸 Saídas: <b>'+money(sai)+'</b><br>❤️ Saldo: <b>'+money(ent-sai)+'</b></p>';
+document.getElementById('relatorio').innerHTML='<p>Pacientes: <b>'+d.pacientes.length+'</b> • Visitas agendadas: <b>'+d.agenda.length+'</b><br>Lançamentos: <b>'+d.financeiro.length+'</b> • Itens em estoque: <b>'+d.estoque.length+'</b><br>Saldo financeiro: <b>'+money(ent-sai)+'</b></p>'}
 let deferred;addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e});
-document.getElementById('install').onclick=async()=>{if(deferred){deferred.prompt()}else{alert('Para instalar a amostra: toque nos três pontinhos do navegador e em "Instalar aplicativo" / "Adicionar à tela inicial". 🧸')}};
+document.getElementById('install').onclick=async()=>{if(deferred){deferred.prompt()}else{alert('Para instalar o aplicativo: toque nos três pontinhos do navegador e em "Instalar aplicativo" / "Adicionar à tela inicial". 🧸')}};
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
 </script></body></html>
